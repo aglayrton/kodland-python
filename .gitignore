@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Pygame Zero
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Arquivos educacionais (não incluir no repositório principal)
+versao_simples/
+aprendendo_por_etapas/
+guias/
+README_EDUCACIONAL.md
+COMECE_AQUI.txt
+QUICK_START.txt
