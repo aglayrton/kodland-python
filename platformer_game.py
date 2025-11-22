@@ -38,6 +38,8 @@ class AnimatedSprite:
 
     def get_current_actor(self):
         frames = self.walking_frames if self.is_walking else self.idle_frames
+        if self.current_frame >= len(frames):
+            self.current_frame = 0
         return frames[self.current_frame]
 
 
