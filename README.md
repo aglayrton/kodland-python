@@ -45,8 +45,8 @@ Aventura Plataforma é um jogo educativo desenvolvido em Python que implementa m
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/aglayrtonjuliao/platformer_game.git
-cd platformer_game
+git clone https://github.com/aglayrton/kodland-python.git
+cd kodland-python/platformer_game
 ```
 
 2. Instale as dependências:
